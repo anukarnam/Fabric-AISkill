@@ -2,9 +2,6 @@
 
 ![Microsoft Fabric](/images/fabric.svg)
 ![AI Skill](/images/ai_skills_64_item.svg)
-
-
-
 ![repoType](https://img.shields.io/badge/Microsoft%20Fabric-Lab-green)
 
 ## Contents
@@ -17,20 +14,17 @@
 
 
 ## Introduction
+> [AI Skill is] a new capability in Fabric that enables you to create your own generative AI experiences. We believe that generative AI allows you to have a fundamentally new way to interact with your data, which we think will have a dramatic impact on data-driven decision-making in organizations around the world. After months of testing, we’re excited to put it in the hands of all Fabric customers.
 
-> [AI Skill is] a new capability in Fabric that allows you to build your own generative AI experiences. We believe that generative AI enables a fundamentally new way for you to interact with your data, dramatically increasing the amount of data-driven decision-making in organizations across the world. After months of testing, we’re excited to put this tool in the hands of all Fabric customers.[^1]
-
-> [!NOTE]
 > AI Skill is currently in Public Preview.
 
 ### AI Skill Features
-- Write natural language questions about your data to AI Skill and it will write SQL and run it for you, returning the answer.
-- Publish the AI Skill as an endpoint for consumption by other sources, eg custom Copilots
+- Ask natural language questions of your data through AI Skill and it will write SQL on your behalf and execute it to provide you the answer.
+- Publish the AI Skill as a service for other sources to consume, eg custom Copilots
 
 ## Next Steps
 [Prerequisites](/prerequisites.md)
-
-[^1]: https://blog.fabric.microsoft.com/en-us/blog/introducing-ai-skills-in-microsoft-fabric-now-in-public-preview/
+https://blog.fabric.microsoft.com/en-us/blog/introducing-ai-skills-in-microsoft-fabric-now-in-public-preview/
 
 
 ## Links
